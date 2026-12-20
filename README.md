@@ -2,7 +2,7 @@ I'm Extinxi, an AI engineer in training from Norway. I build practical AI system
 
 ### Currently building
 
-- **VESTIGIUM**, a multi-agent AI system: linked Obsidian vaults as long-term memory, model routing that keeps token costs down, and agents that check their own work. It will be released for anyone to use with their own vaults and files.
+- **VESTIGIUM**, a multi-agent AI system: linked Obsidian vaults as long-term memory, model routing that keeps token costs down, and agents that check their own work. Free for anyone to use with their own vaults and files: [Extinxi/vestigium](https://github.com/Extinxi/vestigium).
 
 ### More
 
