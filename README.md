@@ -2,7 +2,9 @@ I'm Extinxi, an AI engineer in training from Norway. I build practical AI system
 
 ### Projects
 
-- **VESTIGIUM** (completed, Dec 2026), a multi-agent AI system: linked Obsidian vaults as long-term memory, model routing that keeps token costs down, and agents that check their own work. Free for anyone to use with their own vaults and files: [Extinxi/vestigium](https://github.com/Extinxi/vestigium).
+- **VESTIGIUM** (completed, Dec 2026), a multi-agent AI system: linked Obsidian vaults as long-term memory, model routing that keeps token costs down, and reviewer agents for high-stakes work. Free for anyone to use with their own vaults and files: [Extinxi/vestigium](https://github.com/Extinxi/vestigium).
+- **Revocamen** (Dec 2026), an undo button for Claude Code: a Windows app that checks whether it did what you asked, and undoes what you didn't ask for. The checking runs on a small model on your own PC. Source-available: [Extinxi/revocamen](https://github.com/Extinxi/revocamen).
+- **Spatium** (Dec 2026), a black space theme for Zen Browser, with a start page where every bookmark folder is a planet. Source-available: [Extinxi/spatium-zen](https://github.com/Extinxi/spatium-zen).
 
 ### More
 
