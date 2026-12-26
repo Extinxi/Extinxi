@@ -3,7 +3,8 @@ I'm Extinxi, an AI engineer in training from Norway. I build practical AI system
 ### Projects
 
 - **VESTIGIUM** (completed, Dec 2026), a multi-agent AI system: linked Obsidian vaults as long-term memory, model routing that keeps token costs down, and reviewer agents for high-stakes work. Free for anyone to use with their own vaults and files: [Extinxi/vestigium](https://github.com/Extinxi/vestigium).
-- **Web browser** (Dec 2026), a black space theme for Zen Browser, with a 3D start page where every folder of links is a planet you can fly to. Two styles to choose from: Spatium for Zen, made of dots, and Spatium Classic. Source-available: [Extinxi/spatium-zen](https://github.com/Extinxi/spatium-zen).
+- **Corvigilium** (Dec 2026, still being built), a personal assistant for Windows: talk or write to it, and it answers with fixed commands, a local model or Claude. A guard written in code decides what its agents may do. The code, with invented examples: [Extinxi/corvigilium-skeleton](https://github.com/Extinxi/corvigilium-skeleton).
+- **Web browser** (Dec 2026), a black space theme for the whole of Zen Browser, with a 3D start page where every folder of links is a planet you can fly to. Two styles to choose from: Spatium for Zen, where everything is made of dots, and Spatium Classic. Source-available: [Extinxi/spatium-zen](https://github.com/Extinxi/spatium-zen).
 
 ### Courses
 
